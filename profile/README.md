@@ -34,9 +34,9 @@ Published under the authors' university affiliations. Full list: [octorynlab.org
 
 Each researcher keeps an academic affiliation and has a homepage on [octorynlab.ai](https://octorynlab.ai).
 
-- [Yiting (Chris) Duan](https://octorynlab.ai/researcher/chris) — Computational science
+- [Yiting (Chris) Duan](https://octorynlab.ai/researcher/chris) — Time Series & Post-training 
 - [Hao Wu](https://octorynlab.ai/researcher/hao-wu) — VLA & robotics
-- [Kai Zhao](https://octorynlab.ai/researcher/kai-zhao) — Post-training
+- [Kai Zhao](https://octorynlab.ai/researcher/kai-zhao) — Computational Vision
 - [Longyan Tan](https://octorynlab.ai/researcher/longyan-tan) — VLA & robotics
 
 ## Work with us
